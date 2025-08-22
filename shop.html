@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .topbar{
+            height: 80px;
+            background-color: black;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .topbar-left h1{
+            color: white;
+            font-size: 30px;
+        }
+        
+        button{
+            padding: 8px;
+            background-color: orange;
+            border: 2px solid orange;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+        }
+    
+       
+        .shop{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+
+        }
+        .shopCard{
+            height: 390px;
+            width: 300px;
+            border: 2px solid rgb(150, 142, 142);
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        
+        .shopCard img{
+            height: 260px;
+            width: 297px;
+          
+        }
+        .shopCard p{
+            margin: 10px;
+            text-align: center;
+            font-size: 20px;
+        }
+        .shopCard span{ 
+            padding-left: 120px;
+            font-size: 20px;
+        }
+        .shopCard button{
+            margin-left: 95px;
+            margin-top: 15px;
+            width: 100px;
+            height: 33px;
+            padding: 4px;
+            background-color: #e4b829;
+            border: 2px solid #e4b829;
+            border-radius: 5px;
+            color: #ffffff;
+            font-size: 15px;
+        }
+        .shopCard button:hover{
+            background-color: #ffffff;
+            border: 2px solid #958383;
+            color:#e4b829;
+        }
+        @media only screen and (max-width: 600px) {
+        .topbar{
+            height: 120px;
+            display: block;
+        }
+        .topbar-left h1{
+            text-align: center;
+            color: white;
+            font-size: 30px;
+            padding-top: 15px;
+            margin-left: -180px;
+            padding-top: 40px;
+        }
+       
+       
+        .home-btn{
+            padding-left: 250px;
+            margin-top: -30px;
+           
+        }
+        button{
+            padding: 7px;
+            font-size: 15px;
+            border-radius: 5px;
+            background-color: orange;
+            border: 2px solid orange;
+        }
+        a{ 
+            color: black;
+            text-decoration: none;
+        }
+        
+        .shop{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+
+
+        }
+         .shopCard{
+            height: 320px;
+            width: 179px;
+            border: 2px solid rgb(208, 200, 200);
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .shopCard img{
+            height: 190px;
+            width: 176px;
+        }
+        .shopCard p{
+            margin: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .shopCard span{ 
+            padding-left: 65px;
+            font-size: 18px;
+        }
+       
+        .shopCard button{
+            margin-left: 40px;
+           
+        }
+         .shopCard button{
+            margin-left: 43px;
+            margin-top: 15px;
+            width: 90px;
+            height: 33px;
+            padding: 4px;
+            background-color: #e4b829;
+            border: 2px solid #e4b829;
+            border-radius: 5px;
+            color: #ffffff;
+            font-size: 15px;
+        }
+       
+        }
+
+    </style>
+</head>
+<body>
+    <div class="topbar">
+       <div class="topbar-left">
+            <h1>StyleMart</h1>
+       </div>
+      
+        <div class="home-btn">
+        <button type="submit"><a href="index.html">Back To Home</a></button>
+    </div>
+    </div> 
+   
+    <h3 style="text-align: center;padding: 40px; font-size: 25px;">Men's</h3>
+    <div class="shop">
+        <div class="shopCard">
+            <img src="https://campussutra.com/cdn/shop/products/CSMSSRT5817_1.webp?v=1710944872" alt="img">
+            <p>Men printed casual</p>
+            <span> &#8377 600</span><br>
+            <button>Buy Now</button>
+        </div>
+         <div class="shopCard">
+            <img src="https://assets.myntassets.com/dpr_1.5,q_60,w_400,c_limit,fl_progressive/assets/images/2025/JUNE/19/vvFOtrw0_1666387306c04cdf8eef80c5fc3ea589.jpg" alt="img">
+            <p>Men Casual wear</p>
+            <span> &#8377 700</span>
+            <button>Buy Now</button>
+            
+        </div>
+         <div class="shopCard">
+            <img src="https://imagescdn.vanheusenindia.com/img/app/product/8/895183-10923477.jpg?auto=format&w=390" alt="img">
+            <p>Men check shirt</p>
+            <span> &#8377 500</span>
+            <button>Buy Now</button>
+        </div>
+        <div class="shopCard">
+            <img src="https://blackberrys.com/cdn/shop/files/Linen_Casual_Navy_Printed_Shirt_Rayen-ES013972N1-image1_533x.jpg?v=1752234032" alt="img">
+            <p>Men Casual wear</p>
+            <span> &#8377 600</span>
+            <button>Buy Now</button>
+        </div>
+    </div>
+    <h3 style="text-align: center;padding: 40px;font-size: 25px;">Women's</h3>
+     <div class="shop">
+        <div class="shopCard">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoKodJ2hlwko48iKYwrUBOtWdXByjO8parAg&s" alt="img">
+            <p>Westside Zuba Tiered</p>
+            <span> &#8377 600</span>
+            <button>Buy Now</button>
+        </div>
+         <div class="shopCard">
+            <img src="https://img.theloom.in/blog/wp-content/uploads/2024/03/thumb3.png" alt="img">
+            <p>Women Ethenic wear</p>
+            <span> &#8377 800</span>
+            <button>Buy Now</button>
+        </div>
+         <div class="shopCard">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREtQWkVZsPv8odVjOTV2f5kL2nUYLpg5f6L09ZDlm1r-rG3bOrMHWIOQz6djulHuYT5FI&usqp=CAU" alt="img">
+            <p>Knit A-Line Dress</p>
+            <span> &#8377 700</span>
+            <button>Buy Now</button>
+        </div>
+        <div class="shopCard">
+            <img src="https://palkhifashion.com/cdn/shop/collections/palazzo-suits-334032.jpg?v=1746309121&width=2667" alt="img">
+            <p>Women Ethenic wear</p>
+            <span> &#8377 1300</span>
+            <button>Buy Now</button>
+        </div>
+    </div>
+     <h3 style="text-align: center;padding: 40px;font-size: 25px;">Kid's</h3>
+    <div class="shop">
+        <div class="shopCard">
+            <img src="https://i.pinimg.com/236x/f8/b9/7f/f8b97f3445e536222b97597bac0c596e.jpg" alt="img">
+            <p>Kids Ethenic wear</p>
+            <span> &#8377 600</span>
+            <button>Buy Now</button>
+        </div>
+         <div class="shopCard">
+            <img src="https://www.shopmodest.pk/cdn/shop/files/Artboard13.jpg?v=1751105809&width=600" alt="img">
+            <p>Teens Eastern </p>
+            <span> &#8377 500</span>
+            <button>Buy Now</button>
+        </div>
+         <div class="shopCard">
+            <img src="https://peekaabookids.com/cdn/shop/files/HC_08218_60460b2a-3c4d-40ef-98bf-3a1ec6602935.jpg?v=1739291707&width=1946" alt="img">
+            <p>Blue Twinning-Girl</p>
+            <span> &#8377 450</span>
+            <button>Buy Now</button>
+        </div>
+        <div class="shopCard">
+            <img src="https://i.pinimg.com/236x/87/e7/ff/87e7ff9c2f1194e29881bc49a9671ded.jpg" alt="img">
+            <p>Veera Dress</p>
+            <span> &#8377 500</span>
+            <button>Buy Now</button>
+        </div>
+    </div>
+    <h3 style="text-align: center;padding: 40px; font-size: 25px;">Accessories</h3>
+    <div class="shop">
+        <div class="shopCard">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhuCagHjjt7YZ8rsU2pkzigV5J1Yu4L3Ge4w&s" alt="img">
+            <p>Handbags for women</p>
+            <span> &#8377 500</span>
+            <button>Buy Now</button>
+        </div>
+         <div class="shopCard">
+            <img src="https://easycart.in/wp-content/uploads/2023/03/38-8.jpg" alt="img">
+            <p> Butterfly Sunglasses</p>
+            <span> &#8377 200</span>
+            <button>Buy Now</button>
+        </div>
+         <div class="shopCard">
+            <img src="https://accessorizelondon.in/cdn/shop/products/MN-28202901001_1_363058e8-acf3-4374-98a4-4adc8cc903fd.jpg?crop=center&height=2000&v=1664191591&width=2000" alt="img">
+            <p>Ladies Necklace</p>
+            <span> &#8377 150</span>
+            <button>Buy Now</button>
+        </div>
+        <div class="shopCard">
+            <img src="https://nostrain.in/cdn/shop/files/PCS-07_1.webp?v=1749729367" alt="img">
+            <p>Casual Sandal</p>
+            <span> &#8377 200</span>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>

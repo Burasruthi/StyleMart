@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .topbar{
+            height: 80px;
+            background-color: black;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .topbar-left h1{
+            color: white;
+            font-size: 30px;
+        }
+        
+        button{
+            padding: 8px;
+            background-color: orange;
+            border: 2px solid orange;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+        }
+        .loginForm{ 
+            height: 340px;
+            width: 290px;
+            border: 2px solid #999393;
+            margin: auto; 
+            margin-top: 80px; 
+            padding: 10px;
+            background-color: #FFFFFF;
+            border-radius: 4px;   
+        }
+        .loginForm h4{
+            font-size: 30px;
+            text-align: center;
+            margin: 20px;
+        }
+        input[type="text"],[type="password"]{
+            width: 70%;
+            padding: 10px;
+            margin: 10px;
+            margin-left: 35px;
+        }
+        input[type="submit"]{
+            padding: 7px;
+            margin: 10px 0px 10px 35px;
+            
+            width: 70%;
+            color: #FFFFFF;
+            background-color: #e4b829;
+            border: 1px solid #e4b829;
+            border-radius: 5px;
+            cursor: pointer;
+           
+
+        }
+        input[type="submit"]:hover{
+            background-color: white;
+            color: #e4b829;
+            border: 2px solid rgb(141, 132, 132);
+
+        }
+        input::placeholder{
+            font-size: 13px;
+            padding-left: 5px;
+        }
+        p{
+            margin: 0px;
+            padding: 5px;
+            text-align: center;
+            font-size: 13px;
+            cursor: pointer;
+        }
+        p:hover{
+            color: blue;
+        }
+        .loginForm span{
+            font-size: 14px;
+            padding: 50px;
+            
+        }
+        
+        
+        @media only screen and (max-width: 600px){
+        .topbar{
+            height: 120px;
+            display: block;
+        }
+        .topbar-left h1{
+            text-align: center;
+            color: white;
+            font-size: 30px;
+            padding-top: 15px;
+            margin-left: -180px;
+            padding-top: 40px;
+        }
+         .home-btn{
+            padding-left: 250px;
+            margin-top: -30px;
+           
+        }
+        button{
+            padding: 7px;
+            font-size: 15px;
+            border-radius: 5px;
+            background-color: orange;
+            border: 2px solid orange;
+        }
+        a{ 
+            color: black;
+            text-decoration: none;
+        }
+        .loginForm{ 
+            height: 300px;
+            width: 250px;
+            border: 2px solid #999393;
+            margin: auto; 
+            margin-top: 50px; 
+            padding: 10px;
+            background-color: #FFFFFF;
+            border-radius: 4px;   
+        }
+        .loginForm h4{
+            font-size: 25px;
+            text-align: center;
+            margin: 20px;
+        }
+        input[type="text"],[type="password"]{
+            width: 80%;
+            padding: 7px;
+            margin: 7px;
+            margin-left: 21px;
+        }
+       
+
+        input[type="submit"]{
+            padding: 7px;
+            margin: 10px 0px 10px 25px;
+            
+            width: 80%;
+            color: #FFFFFF;
+            background-color: #e4b829;
+            border: 1px solid #e4b829;
+            border-radius: 5px;
+            cursor: pointer;
+           
+
+        }
+        .loginForm span{
+            font-size: 13px;
+            padding: 15px;
+            
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+       <div class="topbar-left">
+            <h1>StyleMart</h1>
+       </div>
+       <!-- <div class="topbar-right">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+       </div> -->
+        <div class="home-btn">
+        <button type="submit"><a href="index.html">Back To Home</a></button>
+    </div>
+    </div>
+    <div class="loginForm">
+            <h4>StyleMart</h4>
+        <form>
+            <input type="text" placeholder="Email" name="email" id="email"><br>
+            <input type="password" placeholder="Password" id="pd"><br>
+            <input type="submit"value="Login" onclick="loginForm(event)">
+            <p style="color: red;" id="error"> </p>
+            <p >Forgot Password?</p>
+            <span>Create Account <a href="register.html">Register here</a></span>
+
+        </form>
+       
+
+    </div>
+    <script>
+        function loginForm(e){
+            let email=document.getElementById("email").value;
+            let pd=document.getElementById("pd").value;
+            let error=document.getElementById("error");
+
+
+            let Femail=localStorage.getItem("email");
+            let Fpd=localStorage.getItem("pd");
+
+            // if(email === Femail && pd === Fpd){
+            //     alert("login success!");
+            // }
+            // else{
+            //     alert("email or password doesn't matchh")
+            // }
+            if(email && pd !=null){
+                if(email === Femail && pd === Fpd){
+                    alert("login success!");
+                }
+                else{
+                alert("email or password doesn't match")
+                }
+
+            }
+            else{
+                e.preventDefault();
+                error.innerText="Please fill the above details"
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .topbar{
+            height: 80px;
+            background-color: black;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .topbar-left h1{
+            color: white;
+            font-size: 30px;
+        }
+        button{
+            padding: 8px;
+            background-color: orange;
+            border: 2px solid orange;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+        }
+          .loginForm{ 
+            height: 370px;
+            width: 320px;
+            border: 2px solid #aea2a2;
+            margin: auto; 
+            margin-top: 70px; 
+            padding-left: 20px;
+            background-color: white;
+            border-radius: 4px;   
+        }
+        .loginForm h4{
+            font-size: 23px;
+            text-align: center;
+            margin: 25px;
+        }
+        input[type="text"],[type="password"],[type="email"]{
+            padding: 7px;
+            margin: 7px 25px;
+            width: 75%;
+            box-sizing: border-box
+        }
+        input[type="submit"]{
+            padding: 5px;
+            margin: 7px 25px;
+            width: 75%;
+            color: white;
+            background-color: #e4b829;
+            border: 1px solid #e4b829;
+            border-radius: 5px;
+            cursor: pointer;
+            box-sizing: border-box;
+            
+        }
+        input[type="submit"]:hover{
+            background-color: white;
+            color: #e4b829;
+            border: 2px solid rgb(141, 132, 132);
+
+        }
+        input::placeholder{
+            font-size: 13px;
+            padding-left: 3px;
+        }
+        p{
+            margin-top: 5px;
+            margin-left: -19px;
+            text-align: center;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .loginForm span{
+            color:red; font-size: 12px; padding-left: 50px; margin: 10px;
+        }
+      
+
+        @media only screen and (max-width: 600px){
+        .topbar{
+            height: 120px;
+            display: block;
+        }
+        .topbar-left h1{
+            text-align: center;
+            color: white;
+            font-size: 30px;
+            padding-top: 15px;
+            margin-left: -180px;
+            padding-top: 40px;
+        }
+         .home-btn{
+            padding-left: 250px;
+            margin-top: -30px;
+           
+        }
+        button{
+            padding: 7px;
+            font-size: 15px;
+            border-radius: 5px;
+            background-color: orange;
+            border: 2px solid orange;
+        }
+        a{ 
+            color: black;
+            text-decoration: none;
+        }  
+        
+        .loginForm{ 
+            height: 360px;
+            width: 250px;
+            border: 2px solid #aea2a2;
+            margin: auto; 
+            margin-top: 50px; 
+            padding-left: 10px;
+            background-color: white;
+            border-radius: 4px;   
+        }
+        .loginForm h4{
+            font-size: 20px;
+            text-align: center;
+            margin: 25px;
+        }
+        .loginForm span{
+            color:red; font-size: 12px; padding-left: 40px; margin: 10px;
+        }
+        
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+       <div class="topbar-left">
+            <h1>StyleMart</h1>
+       </div>
+        <div class="home-btn">
+            <button type="submit"><a href="index.html">Back To Home</a></button>
+        </div>
+    </div>
+    <div class="loginForm">
+        <h4>Create Account</h4>
+        <form id="form">
+            <input type="text" placeholder="Name" id="name"><br>
+            <input type="email" placeholder="Email" id="email"><br>
+            <input type="password" placeholder="Password" id="pd"><br>
+            <input type="password" placeholder="Confirm Password" id="cpd"><br>
+            <input type="submit"value="Create Account" onclick="registerForm(event)">
+            <span  id="error"></span>
+            <p>Already have an account?<a href="login.html">Login here</a></p>
+            
+        </form>
+       
+
+    </div>
+    <script>
+
+         function registerForm(event){
+
+            
+                const name=document.getElementById("name").value;
+                const email=document.getElementById("email").value;
+                const pd=document.getElementById("pd").value;
+                const cpd=document.getElementById("cpd").value;
+
+                localStorage.setItem("name",name);
+                localStorage.setItem("email",email);
+                localStorage.setItem("pd",pd);
+                localStorage.setItem("cpd",cpd);
+
+
+
+                localStorage.getItem("name");
+                localStorage.getItem("email");
+                localStorage.getItem("pd");
+                localStorage.getItem("cpd");
+           
+            if(name && email && pd && cpd){
+                error.innerText=" ";
+                if(pd === cpd){
+                    console.log("register")
+                    alert("Account created successfull!");
+                }
+                else{
+                   
+                    alert("password doesn't match");
+                }
+               
+              
+            }
+            else{
+                event.preventDefault();
+                console.log(error.innerText="Please fill the above details");
+                error.innerText="Please fill the above details";
+                
+            }
+             
+           
+
+        }
+       
+
+    </script>
+</body>
+</html>

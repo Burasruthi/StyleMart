@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .topbar{
+            height: 80px;
+            background-color: black;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            position: relative;
+        }
+        .hanburger{
+            display: none;
+            color: white;
+            font-size: 30px;
+            position: absolute;
+            right: 35px;
+        }
+       
+        .topbar-left h1{
+            color: white;
+            font-size: 30px;
+        }
+        ul{
+            display: flex;
+        }
+        .topbar-right a{
+            margin: 15px;
+            color: white;
+            font-size: 20px;
+            text-decoration: none;
+        }
+         a:hover{
+            color:#e4b829;
+        }
+        .topbar-right a:hover{
+            color: gold;
+        }
+        .heroimage img{
+            height: 450px;
+            width: 100%;
+        }
+        .category{
+            text-align: center;
+            margin: 20px;
+        }
+        .category button{
+            height: 50px;
+            width: 150px;
+            background-color: #FFFFFF;
+            border: 2px solid rgb(208, 200, 200);
+            border-radius: 5px;
+            font-size: 19px;
+            margin: 20px 5px 20px 5px;
+            cursor: pointer;
+        }
+         .productsCards{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;  
+        }
+        .cards{
+            border: 2px solid rgb(208, 200, 200);
+            border-radius: 10px;
+            height: 380px;
+            width: 280px;
+            cursor: pointer;  
+        }
+        .cards img{
+            height: 270px;
+            width: 278px;
+            border: 2px solid rgb(208, 200, 200);
+            margin: -1px;
+            border-radius: 5px 5px 0px 0px;
+        }
+        .cards p{
+            font-size: 20px;
+            text-align: center;
+            margin: 10px;
+            
+        }
+        .cards span{
+            padding: 110px;
+            font-size: 20px;
+            
+        }
+        
+        .products{
+            margin-bottom: 40px;
+        }
+        .products h2{
+            text-align: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-bottom: 20px;
+        }
+        .footerSection{
+            background-color: #000000bd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            height: 180px;
+        }
+        .footerleft h4{
+            padding: 0px;
+            margin: 15px;
+            color: #F8F8F8;
+            font-size: 30px;
+        }
+        .footerleft p{
+            font-size: 19px;
+            color: #F8F8F8
+        }
+        .footermiddle h4 {
+            padding: 0px;
+            margin: 0px;
+            color: #F8F8F8;
+            font-size: 23px;
+        }
+        .footermiddle p{
+            margin: 0px;
+            font-size: 19px;
+            color: #F8F8F8;
+            padding: 2px;
+        }
+        
+        @media only screen and (max-width: 600px){
+            .topbar{
+            height: 120px;
+            display: block;
+        }
+        .topbar-left h1{
+            text-align: center;
+            color: white;
+            font-size: 30px;
+            padding-top: 15px;
+            margin-left: -180px;
+            padding-top: 40px;
+        }
+        .topbar-right{
+            text-align: center;
+            padding-top: 23px;
+            
+        }
+        .hanburger{
+            display: block;
+            margin-top: -35px;
+        }
+        #menu{
+            display: none;
+        }
+        #menu.active{
+            background-color: rgba(0, 0, 0, 0.903);
+            height: 140vh;
+            padding-top: 50px;
+            display: block;
+        }
+        body.no-scroll {
+            overflow: hidden;
+        }
+        ul{
+            display: flex;
+            flex-direction: column;
+        }
+
+       
+        li{
+            padding: 23px;
+        }
+        .topbar-right a{
+            flex-direction: column;
+            margin: 9px;
+            color: white;
+            font-size: 25px;
+            text-decoration: none;
+            
+                
+        }
+        .heroimage img{
+            height: 350px;
+            width: 100%;
+        }
+            .category button{
+                width: 130px;   
+            }
+            .category button{
+                height: 40px;
+                width: 150px;
+                background-color: #FFFFFF;
+                border: 2px solid rgb(208, 200, 200);
+                border-radius: 5px;
+                font-size: 15px;
+                margin: 10px 3px 10px 3px;
+                cursor: pointer;
+            }
+            .cards{
+                border: 2px solid rgb(208, 200, 200);
+                border-radius: 10px;
+                height: 300px;
+                width: 180px;
+                cursor: pointer;  
+                margin-top: 15px;
+        }
+        .cards img{
+            height: 200px;
+            width: 179px;
+            border: 2px solid rgb(208, 200, 200);
+            margin: -1px;
+            border-radius: 5px 5px 0px 0px;
+        }
+        .cards p{
+            font-size: 13px;
+            text-align: center;
+            margin: 10px;
+            
+        }
+        .cards span{
+            padding: 60px;
+            font-size: 19px;
+            
+        }
+            .productsCards{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;   
+            }
+            .products h2{
+                margin-bottom: 20px;
+            }
+            .footerSection{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 45px;
+                height: 250px;
+        }
+        .footerleft h4{
+            padding: 0px;
+            margin: 15px;
+            color: #F8F8F8;
+            font-size: 20px;
+        }
+        .footerleft p{
+            font-size: 15px;
+            color: #F8F8F8
+        }
+        .footermiddle h4 {
+            padding: 0px;
+            margin: 0px;
+            color: #F8F8F8;
+            font-size: 20px;
+        }
+        .footermiddle p{
+            margin: 0px;
+            font-size: 13px;
+            color: #F8F8F8;
+            padding: 2px;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+       <div class="topbar-left">
+            <h1>StyleMart</h1>
+       </div>
+       <div class="hanburger" onclick="addMenu()">
+        <p>&#9776</p>
+       </div>
+       <div class="topbar-right" id="menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+            
+       </div>
+    </div>
+    
+    <div class="heroimage">
+        <img src="https://template.canva.com/EAE2EKVGw3g/1/0/1600w-nfZIDzi9ORU.jpg" alt="Hero image">
+    </div>
+    <div class="category">
+        <button>Men</button>
+        <button>Women</button>
+        <button>Kids</button>
+        <button>Accessories</button>
+
+    </div>
+    <div class="products">
+        <h2>Trending Now</h2>
+        <div class="productsCards">
+            <div class="cards">
+                <img src="https://blog.g3fashion.com/wp-content/uploads/2021/06/mens-casual-shirts.jpg">
+                <p>Men's Casual Fashion</p>
+                <p style="font-size: 18px; color: blue;">Starts at</p>
+                <span>&#8377 600</span>
+            </div>
+            <div class="cards">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqJiNZpg6L-Ev8yhinX0N-aGDfiDtIJLaonQ&s">
+                <p>Women Wstern Wear</p>
+                <p style="font-size: 18px; color: blue;">Starts at</p>
+                <span>&#8377 700</span>
+            </div>
+            <div class="cards">
+                <img src="https://assets0.mirraw.com/images/12469088/47149-min_zoom.jpg?1715922244">
+                <p>Kids Ethenic Wear</p>
+                <p style="font-size: 18px; color: blue;">Starts at</p>
+                <span>&#8377 900</span>
+            </div>
+            <div class="cards">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEZZO7d-4q697MNftNRVf0jfHp0H6M4jCVEA&s">
+                <p>Accessories</p>
+                <p style="font-size: 18px; color: blue;">Starts at</p>
+                <span>&#8377 100</span>
+            </div>
+            
+        </div>
+        
+
+    </div>
+    <div class="footerSection">
+        <div class="footerleft">
+            <h4>StyleMart</h4>
+            <p>Your Style, Your Way</p>
+        </div>
+        <div class="footermiddle">
+            <h4>Shop</h4>
+            <p>Men</p>
+            <p>Women</p>
+            <p>Kids</p>
+            <p>Accessories</p>   
+        </div>
+    </div>
+    
+    <script>
+        let menu = document.getElementById("menu");
+        function addMenu(){
+           let isActive=menu.classList.toggle("active")
+           if(isActive){
+            document.body.classList.add('no-scroll')
+           }
+           else{
+            document.body.classList.remove('no-scroll')
+           }
+        }
+    </script>
+  
+</body>
+</html>
